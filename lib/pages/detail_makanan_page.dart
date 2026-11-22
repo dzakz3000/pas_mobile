@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
+import 'package:pas_project/pages/checkout_page.dart';
 
 import '../controllers/detail_makanan_controller.dart';
 
@@ -73,6 +74,23 @@ class DetailMakananPage extends StatelessWidget {
               style: const TextStyle(fontSize: 15),
             ),
           ],
+        ),
+      ),
+
+      //tombol Checkout menempel di bawah layar
+      bottomNavigationBar: SafeArea(
+        child: Padding(
+          padding: const EdgeInsets.all(16.0),
+          child: SizedBox(
+            width: double.infinity,
+            height: 50,
+            child: ElevatedButton(
+              onPressed: () {
+                Get.to(() => const CheckoutPage(), arguments: controller.makanan);
+              },
+              child: const Text('Checkout', style: TextStyle(fontSize: 18)),
+            ),
+          ),
         ),
       ),
     );
