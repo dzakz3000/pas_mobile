@@ -6,48 +6,48 @@ class ListMakananController extends GetxController {
   // Data makanan masih hardcoded
   final dataMakanan = <MakananModel>[
     MakananModel(
-      namaMakanan: 'Soto ayam',
-      harga: '10.000',
+      namaMakanan: 'Nasi Goreng Spesial',
+      harga: '25.000',
       rating: '⭐⭐⭐⭐⭐',
-      review: 'Sotonya enak kuahnya mantap',
+      review: 'Nasi gorengnya bumbunya enak meresap',
       deskripsi:
-      'Soto ayam dengan kuah kaldu kuning yang gurih dan kaya rempah, disajikan lengkap dengan suwiran ayam, bihun, tauge, irisan telur, serta taburan bawang goreng.',
+      'Nasi goreng bumbu rempah dengan telur mata sapi, ayam suwir, dan kerupuk',
       gambarPath: 'assets/images/soto.jpg',
     ),
     MakananModel(
-      namaMakanan: 'Ca kangkung',
-      harga: '8.000',
+      namaMakanan: 'Ayam Bakar Madu',
+      harga: '30.000',
       rating: '⭐⭐⭐⭐⭐',
-      review: 'Ca kangkungnya fresh enak pedasnya pas',
+      review: 'Ayam bakarnya enak smoky',
       deskripsi:
-      'Tumis kangkung segar pilihan yang dimasak dengan bumbu bawang putih, cabai, dan saus tiram, menghasilkan tekstur sayur yang tetap renyah dan gurih.',
+      'Ayam bakar olesan madu murni lengkap dengan sambal terasi dan lalapan.',
       gambarPath: 'assets/images/kangkung.jpg',
     ),
     MakananModel(
-      namaMakanan: 'Ayam geprek',
-      harga: '12.000',
+      namaMakanan: 'Sate ayam madura',
+      harga: '28.000',
       rating: '⭐⭐⭐⭐',
-      review: 'Sambelnya enak bikin nagih',
+      review: 'Satenya enak',
       deskripsi:
-      'Ayam goreng tepung crispy yang digeprek bersama sambal bawang ulek segar yang pedasnya nampol dan bikin ketagihan, cocok disantap dengan nasi hangat.',
+      '10 Tusuk sate ayam daging pilihan dengan siraman bumbu kacang kental.',
       gambarPath: 'assets/images/geprek.jpg',
     ),
     MakananModel(
-      namaMakanan: 'Sate kambing',
-      harga: '15.000',
+      namaMakanan: 'Mie ayam bakso',
+      harga: '20.000',
       rating: '⭐⭐⭐⭐',
-      review: 'Satenya tidak bau amis atau prengus enak sekali',
+      review: 'Mie nya enak kualitasnya bagus, kuahnya kaldunya segar',
       deskripsi:
-      'Potongan daging kambing empuk pilihan yang dibakar menggunakan arang, disajikan dengan bumbu kecap manis, irisan bawang merah segar, dan potongan cabai rawit.',
+      'Mie kenyal dengan topping ayam kecap, sawi hijau, dan 2 butir bakso sapi.',
       gambarPath: 'assets/images/sate.jpg',
     ),
     MakananModel(
-      namaMakanan: 'Gulai kambing',
-      harga: '14.000',
+      namaMakanan: 'Es Teh Manis Jumbo',
+      harga: '8.000',
       rating: '⭐⭐⭐⭐⭐',
-      review: 'Gulainya enak sekali kuahnya enak',
+      review: 'Es tehnya manisnya pas segar sekali',
       deskripsi:
-      'Olahan daging kambing berkuah santan kental dengan bumbu rempah nusantara yang kuat (seperti kapulaga, cengkeh, dan serai), menghasilkan rasa yang gurih dan harum.',
+      'Minuman teh melati segar dengan gula asli dan es batu kristal.',
       gambarPath: 'assets/images/gulai.jpg',
     ),
   ].obs;

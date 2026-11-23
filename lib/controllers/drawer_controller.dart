@@ -1,4 +1,4 @@
-import 'package:pas_project/menu/history_page.dart';
+import 'package:pas_project/menu/feat_page.dart';
 import 'package:pas_project/menu/home_page.dart';
 import 'package:pas_project/menu/profile_page.dart';
 import 'package:get/get.dart';
@@ -11,13 +11,13 @@ class DrawerControllerX extends GetxController {
 
   final List<MenuModel> menuItems = [
     MenuModel(title: 'Home', icon: Icons.dashboard),
-    MenuModel(title: 'History', icon: Icons.people),
+    MenuModel(title: 'Feat', icon: Icons.people),
     MenuModel(title: 'Profile', icon: Icons.person),
   ];
 
   final List<Widget> pages = [
     const HomePage(),
-    const HistoryPage(),
+    const FeatPage(),
     const ProfilePage(),
   ];
 

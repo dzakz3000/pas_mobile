@@ -64,14 +64,12 @@ class HomePage extends StatelessWidget {
                                   height: 90,
                                   width: double.infinity,
                                   fit: BoxFit.cover,
-                                  errorBuilder: (context, error, stackTrace) {
-                                    debugPrint('GAMBAR GAGAL: $error');
-                                    return Container(
-                                      height: 90,
-                                      color: Colors.grey[300],
-                                      child: const Icon(Icons.fastfood),
-                                    );
-                                  },
+                                  errorBuilder: (context, error, stackTrace) =>
+                                      Container(
+                                        height: 90,
+                                        color: Colors.grey[300],
+                                        child: const Icon(Icons.fastfood),
+                                      ),
                                 ),
                               ),
                               Padding(

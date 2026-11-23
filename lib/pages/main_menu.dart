@@ -26,9 +26,9 @@ class MainMenu extends StatelessWidget {
               label: 'Home',
             ),
             BottomNavigationBarItem(
-              icon: Icon(Icons.history_outlined),
-              activeIcon: Icon(Icons.history),
-              label: 'History',
+              icon: Icon(Icons.sports_soccer_outlined),
+              activeIcon: Icon(Icons.sports_soccer),
+              label: 'Feat',
             ),
             BottomNavigationBarItem(
               icon: Icon(Icons.person_outline),

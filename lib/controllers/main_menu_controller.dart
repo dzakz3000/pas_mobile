@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 
-import '../menu/history_page.dart';
+import '../menu/feat_page.dart';
 import '../menu/home_page.dart';
 import '../menu/profile_page.dart';
 
@@ -14,7 +14,7 @@ class MainMenuController extends GetxController {
 
   final List<Widget> listPages = const [
     HomePage(),
-    HistoryPage(),
+    FeatPage(),
     ProfilePage(),
   ];
 }
