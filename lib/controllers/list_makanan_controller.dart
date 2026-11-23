@@ -12,7 +12,7 @@ class ListMakananController extends GetxController {
       review: 'Nasi gorengnya bumbunya enak meresap',
       deskripsi:
       'Nasi goreng bumbu rempah dengan telur mata sapi, ayam suwir, dan kerupuk',
-      gambarPath: 'assets/images/soto.jpg',
+      gambarPath: 'assets/images/nasgor.jpg',
     ),
     MakananModel(
       namaMakanan: 'Ayam Bakar Madu',

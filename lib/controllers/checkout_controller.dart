@@ -13,7 +13,7 @@ class CheckoutController extends GetxController {
     makanan = Get.arguments;
   }
 
-  // "10.000" -> 10000
+  // "10.000" = 10000
   int get hargaSatuan => int.parse(makanan.harga.replaceAll(".", ""));
 
   int get subtotal => hargaSatuan * jumlah.value;
@@ -30,7 +30,7 @@ class CheckoutController extends GetxController {
     }
   }
 
-  // 31500 -> "Rp31.500"
+  // 31500 = "Rp31.500"
   String rupiah(int angka) {
     final s = angka.toString();
     final hasil = StringBuffer();

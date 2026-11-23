@@ -8,7 +8,7 @@ class DetailMakananController extends GetxController {
   @override
   void onInit() {
     super.onInit();
-    // Dikirim lewat Get.toNamed(Routes.detailMakanan, arguments: makanan)
+    // dikirim lewat Get.toNamed(Routes.detailMakanan, arguments: makanan)
     makanan = Get.arguments as MakananModel;
   }
 }
