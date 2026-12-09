@@ -1,8 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
+import 'package:pas_project/pages/cart_page.dart';
 import 'package:pas_project/pages/checkout_page.dart';
 
+import '../controllers/cart_controller.dart';
 import '../controllers/detail_makanan_controller.dart';
+import '../models/food_item.dart';
 
 class DetailMakananPage extends StatelessWidget {
   const DetailMakananPage({super.key});
@@ -11,10 +14,25 @@ class DetailMakananPage extends StatelessWidget {
   Widget build(BuildContext context) {
     final controller = Get.put(DetailMakananController());
     final makanan = controller.makanan;
+    final cart = CartController.instance;
 
     return Scaffold(
       appBar: AppBar(
         title: Text(makanan.namaMakanan),
+        actions: [
+          // Ikon keranjang + badge jumlah item
+          ListenableBuilder(
+            listenable: cart,
+            builder: (context, _) => IconButton(
+              onPressed: () => Get.to(() => const CartPage()),
+              icon: Badge(
+                label: Text('${cart.totalItems}'),
+                isLabelVisible: cart.totalItems > 0,
+                child: const Icon(Icons.shopping_cart_outlined),
+              ),
+            ),
+          ),
+        ],
       ),
       body: SingleChildScrollView(
         padding: const EdgeInsets.all(16.0),
@@ -77,19 +95,46 @@ class DetailMakananPage extends StatelessWidget {
         ),
       ),
 
-      //tombol Checkout menempel di bawah layar
+      // Tombol di bawah layar: Tambah ke Keranjang + Checkout
       bottomNavigationBar: SafeArea(
         child: Padding(
           padding: const EdgeInsets.all(16.0),
-          child: SizedBox(
-            width: double.infinity,
-            height: 50,
-            child: ElevatedButton(
-              onPressed: () {
-                Get.to(() => const CheckoutPage(), arguments: controller.makanan);
-              },
-              child: const Text('Checkout', style: TextStyle(fontSize: 18)),
-            ),
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              SizedBox(
+                width: double.infinity,
+                height: 50,
+                child: OutlinedButton.icon(
+                  onPressed: () {
+                    cart.add(FoodItem.fromMakanan(makanan));
+                    Get.snackbar(
+                      'Keranjang',
+                      '${makanan.namaMakanan} ditambahkan ke keranjang',
+                      snackPosition: SnackPosition.TOP,
+                      duration: const Duration(seconds: 2),
+                    );
+                  },
+                  icon: const Icon(Icons.add_shopping_cart),
+                  label: const Text(
+                    'Tambah ke Keranjang',
+                    style: TextStyle(fontSize: 18),
+                  ),
+                ),
+              ),
+              const SizedBox(height: 8),
+              SizedBox(
+                width: double.infinity,
+                height: 50,
+                child: ElevatedButton(
+                  onPressed: () {
+                    Get.to(() => const CheckoutPage(),
+                        arguments: controller.makanan);
+                  },
+                  child: const Text('Checkout', style: TextStyle(fontSize: 18)),
+                ),
+              ),
+            ],
           ),
         ),
       ),

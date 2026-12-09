@@ -5,8 +5,6 @@ LoginModel loginModelFromJson(String str) =>
 
 String loginModelToJson(LoginModel data) => json.encode(data.toJson());
 
-/// Semua field dibuat nullable supaya tidak error saat login gagal
-/// (response gagal biasanya tidak membawa token).
 class LoginModel {
   final bool? status;
   final String? message;
