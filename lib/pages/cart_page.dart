@@ -299,7 +299,7 @@ class _CartPageState extends State<CartPage> {
               const Divider(),
               _summaryRow('Total bayar', rupiah(cart.total), bold: true),
               const SizedBox(height: 10),
-              SizedBox(s
+              SizedBox(
                 width: double.infinity,
                 child: CustomElevatedbutton(
                   text: 'Checkout',
